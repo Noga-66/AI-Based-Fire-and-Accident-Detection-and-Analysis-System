@@ -1,0 +1,9 @@
+.venv/
+.runtime/
+.pip-cache/
+.pip-temp/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
