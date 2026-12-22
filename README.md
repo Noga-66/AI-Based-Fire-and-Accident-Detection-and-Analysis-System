@@ -37,6 +37,9 @@ python3.12 -m venv .venv
 - engine.py: قراءة الصور والفيديو وتشغيل المودل.
 - ain_cnn_simple.keras: المودل الأصلي كما تم رفعه، بدون إعادة تدريب أو تعديل.
 - requirements.txt: المكتبات.
+
+
+live demo [https://ain-eye-of-the-city.streamlit.app/]
 - Run_AIN.bat: تشغيل تلقائي على Windows.
 - .streamlit/config.toml: إعدادات واجهة Streamlit.
 
