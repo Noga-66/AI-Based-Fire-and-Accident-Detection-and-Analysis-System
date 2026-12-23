@@ -4,6 +4,21 @@
 
 [Open the Streamlit demo](https://ain-eye-of-the-city.streamlit.app/) · [Get sample images](./AIN_Test_Images.zip) · [Run locally](#run-locally) · [Explore the notebook](./simple_project.ipynb)
 
+<img width="1847" height="956" alt="Screenshot 2026-12-24 011653" src="https://github.com/user-attachments/assets/d53a19a8-e454-4f63-baeb-2669d09db7fa" />
+
+
+<img width="1850" height="957" alt="Screenshot 2026-12-24 011724" src="https://github.com/user-attachments/assets/7e3d3469-717c-4622-9e1e-3d661063a9f1" />
+
+
+<img width="1848" height="951" alt="Screenshot 2026-12-24 011809" src="https://github.com/user-attachments/assets/c71953ea-da21-40be-9e6a-c111a17d6b51" />
+
+
+<img width="1846" height="952" alt="Screenshot 2026-12-24 011843" src="https://github.com/user-attachments/assets/5609459d-7bd8-41dc-9579-fb9d88b3869b" />
+
+
+
+
+
 AIN uses a convolutional neural network (CNN) to classify a scene as **Fire**, **Smoke**, **Accident** or **Normal**. Upload a photo to compare all four scores, or review a video frame by frame to see when the prediction changes.
 
 ## Try it in a minute
